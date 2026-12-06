@@ -89,6 +89,7 @@ Privacy-friendly web analytics and telemetry.
 
 CMS, RSS readers, and social publishing.
 
+- [Cachecool](https://github.com/mahyarrezghi/cachecool) — Self-hosted website builder for small-business sites, built on finished HTML templates.
 - [Cockpit](https://github.com/Cockpit-HQ/Cockpit) — Headless, API-first content management system.
 - [Miniflux](https://github.com/miniflux/v2) — Minimalist, opinionated self-hosted RSS reader.
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Open-source social media scheduling tool.
