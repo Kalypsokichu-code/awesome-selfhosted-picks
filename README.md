@@ -32,6 +32,7 @@ Notes, knowledge bases, kanban, and personal workspace tools.
 - [Kanba](https://github.com/Kanba-co/kanba) — Minimal open-source Trello alternative.
 - [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume) — Free and open-source resume builder.
 - [Slash](https://github.com/yourselfhosted/slash) — Open-source URL shortener and bookmarks manager.
+- [Work Address](https://github.com/work-address/dashboard) — Time tracking by project with shareable client reports.
 
 ## Communication & Email
 
