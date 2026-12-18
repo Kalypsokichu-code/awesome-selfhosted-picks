@@ -38,6 +38,7 @@ Notes, knowledge bases, kanban, and personal workspace tools.
 Customer support, email infrastructure, newsletters, and notifications.
 
 - [Chatwoot](https://github.com/chatwoot/chatwoot) — Open-source customer support and Intercom alternative.
+- [FeedLog](https://feedlog.ai/) - Open-source AI customer support for SaaS teams, with in-app chat, human handoff, and feature requests captured from support conversations.
 - [Gmail Cleaner](https://github.com/Gururagavendra/gmail-cleaner) — Bulk unsubscribe and clean Gmail locally.
 - [Listmonk](https://github.com/knadh/listmonk) — High-performance self-hosted newsletter and mailing list manager.
 - [Notifuse](https://github.com/Notifuse/notifuse) — Self-hosted Mailchimp and Brevo alternative.
