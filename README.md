@@ -32,6 +32,7 @@ Notes, knowledge bases, kanban, and personal workspace tools.
 - [Kanba](https://github.com/Kanba-co/kanba) — Minimal open-source Trello alternative.
 - [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume) — Free and open-source resume builder.
 - [Slash](https://github.com/yourselfhosted/slash) — Open-source URL shortener and bookmarks manager.
+- [Supacrm](https://github.com/alexandre-sarfati/supacrm) — Open-source CRM your AI assistant reads and writes over MCP, with a kanban pipeline.
 
 ## Communication & Email
 
