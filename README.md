@@ -118,6 +118,7 @@ Authentication, password management, secrets, CAPTCHA, and ad blocking.
 
 Runtimes, search, internal tools, package registries, and AI coding.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — Self-hosted AI API gateway with OpenAI and Anthropic compatibility.
 - [Crikket](https://github.com/redpangilinan/crikket) — Instant bug reporting and feedback tool.
 - [Deno](https://github.com/denoland/deno) — Secure JavaScript and TypeScript runtime.
 - [RepoFlow](https://github.com/RepoFlow-Package-Management) — Universal package registry and proxy manager.
