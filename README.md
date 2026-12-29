@@ -26,6 +26,7 @@ Every project is free, open-source, and actively maintained. Categories are tagg
 Notes, knowledge bases, kanban, and personal workspace tools.
 
 - [Affine](https://github.com/toeverything/AFFiNE) — Local-first Notion and Miro alternative.
+- [Alook](https://github.com/alookai/alook) — Open-source (Apache-2.0) team and community chat workspace with zero per-seat fees and optional local AI coding agent collaboration ([alook.ai](https://alook.ai)).
 - [Colanode](https://github.com/colanode/colanode) — Local-first Slack and Notion alternative.
 - [Docmost](https://github.com/docmost/docmost) — Open-source Notion and Confluence alternative.
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — Virtual whiteboard for hand-drawn-style diagrams.
