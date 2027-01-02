@@ -1,6 +1,6 @@
-# 60 Open-Source Projects
+# 61 Open-Source Projects
 
-> A curated directory of 60 self-hostable, open-source projects worth knowing about.
+> A curated directory of 61 self-hostable, open-source projects worth knowing about.
 
 Every project is free, open-source, and actively maintained. Categories are tagged for quick filtering — jump to any section below.
 
@@ -102,6 +102,7 @@ E-commerce, invoicing, and billing.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Invoicing, billing, and payments platform.
 - [Invoicely](https://github.com/legions-developer/invoicely) — Simple modern invoice generator.
 - [Medusa](https://github.com/medusajs/medusa) — Open-source Shopify alternative for ecommerce.
+- [obop](https://github.com/SpaceCorps/obop) — Self-hosted ERP for CRM, sales orders, invoicing and inventory.
 - [Paymenter](https://github.com/Paymenter/Paymenter) — Open-source billing platform for hosting companies.
 
 ## Security & Privacy
